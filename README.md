@@ -1,6 +1,6 @@
-# Formulario con TU-RED
+# Formulario con un framework propio
 
-Aplicacion de ejemplo construida con **TU-RED**, un framework de JavaScript minimalista creado desde cero para explorar como funcionan el JSX, el Virtual DOM y la gestion de estado con una arquitectura inspirada en FLUX.
+Aplicacion de ejemplo construida con un framework propio, un framework de JavaScript minimalista creado desde cero para explorar como funcionan el JSX, el Virtual DOM y la gestion de estado con una arquitectura inspirada en FLUX.
 
 El proyecto implementa un formulario con campos para nombre, email y mensaje. Cada cambio se guarda en el estado de la aplicacion y, al enviarlo, los datos se muestran como resultado sin recargar la pagina.
 
@@ -75,7 +75,7 @@ formulario/
    |- tu-red.js      # Implementacion del framework TU-RED
 ```
 
-## TU-RED
+## Nombre del framework:TU-RED
 
 El nucleo del framework se encuentra en `src/tu-red.js` y expone estas funciones:
 
